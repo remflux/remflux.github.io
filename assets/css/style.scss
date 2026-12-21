@@ -1,0 +1,22 @@
+---
+---
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+@import "{{ site.theme }}";
+
+body, h1, h2, h3, h4, h5, h6, p, a, li, blockquote {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+.site-header {
+  border-top: none;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.post-content img, .page-content img {
+  display: block;
+  margin: 0 auto 2rem auto;
+  max-width: 480px;
+  width: 100%;
+  border-radius: 6px;
+}
