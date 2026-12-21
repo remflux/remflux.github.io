@@ -15,7 +15,9 @@ Oggi porto avanti progetti indipendenti che mescolano parola, musica, immagini e
 
 Questo sito è un piccolo archivio aperto: appunti di viaggio e tracce per chi ha voglia di curiosare.
 
+
 ---
+
 
 ### Sezioni
 
