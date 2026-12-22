@@ -1,3 +1,8 @@
 title: rem.flux
 description: Inner Landscaper. Sogni, storie e scorie.
 theme: minima
+header_pages:
+  - bio.md
+  - sogni-azioni.md
+  - rassegna-stampa.md
+  - contatti.md
