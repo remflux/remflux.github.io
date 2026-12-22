@@ -18,10 +18,9 @@ Questo sito è un piccolo archivio aperto: appunti di viaggio e tracce per chi h
 
 ---
 
-
 ### Sezioni
 
-* [Sogni e visioni](sogni-visioni)
-* [Il gioco dei sogni](il-gioco-dei-sogni)
+* [Bio](bio)
+* [Sogni e Azioni](sogni-azioni)
 * [Rassegna stampa](rassegna-stampa)
 * [Contatti](contatti)
